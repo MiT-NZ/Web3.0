@@ -1,45 +1,45 @@
-[English](README.en.md)
+[简体中文](README.zh.md) · English
 
-![Web 3.0 会是什么？普通人真正能得到什么？](web3-0-bilingual-tech.png)
+![What Could Web 3.0 Look Like, and What Could It Really Give Us?](web3-0-bilingual-tech.png)
 
-# Web 3.0 会是什么？普通人真正能得到什么？
+# What Could Web 3.0 Look Like, and What Could It Really Give Us?
 
-文｜John Zhang｜2026年12月21日
+By John Zhang | 21 December 2026
 
-先提一个问题：**如果明天你换个平台，你还能带走什么？**
+Let me start with a question: **If you switched platforms tomorrow, what could you take with you?**
 
-照片和视频也许能下载。但开店攒了几年的评价、谈好的作品授权、一直关注你的读者和顾客，却不一定能跟你一起走。你还是那个人，做的还是那件事，换个地方，却好像什么都要从头开始。
+You might be able to download your photos and videos. But the reviews you’ve spent years earning for your shop, the licensing agreements you’ve negotiated, and the readers and customers who’ve followed you may not come with you. You’re still the same person doing the same work, but in a new place it can feel like starting from scratch.
 
-这不只是创作者的烦恼。开小店的、做自由职业的，甚至只是想给家庭照片换个存放地方的人，都可能碰到同一个问题：**我们用了平台这么多年，到底有哪些东西是自己能做主的？**
+This isn’t just a concern for creators. Small business owners, freelancers, and even people looking for a new home for their family photos can all face the same question: **After years of using these platforms, what do we actually get to decide for ourselves?**
 
-### 01 / Web 1.0：我们有自己的小站
+### 01 / Web 1.0: We had our own little corners of the internet
 
-早期的互联网有个人主页、公司官网，也有 BBS 和论坛。那时早就能发帖、聊天、交朋友，并不是只能单向观看。不同的是，一个个网站相对独立，小团队也能在网上拥有一方自己的天地。
+The early internet had personal homepages, company websites, bulletin board systems (BBSs), and forums. People could already post, chat, and make friends. It wasn’t just something you looked at. What was different was that sites were relatively independent, and even a small team could have a place of its own online.
 
-缺点也很实在：好内容不一定有人看见，想找到对的人也没那么容易。
+There was a real downside, too. Good work could go unnoticed, and finding the right people wasn’t always easy.
 
-### 02 / Web 2.0：更多人看见了我们
+### 02 / Web 2.0: More people could find us
 
-社交平台、视频网站和 App 让小店找得到顾客，也让普通人有机会被看见、靠自己的作品赚钱。这是真正的进步。
+Social platforms, video sites, and apps helped small shops find customers. They also gave ordinary people a chance to be seen and earn money from their work. That was real progress.
 
-但当账号、流量和交易越来越集中，很多人也慢慢发现：**作品是自己做的，但离开平台以后能不能接着做，却不完全由自己决定。**
+But as more accounts, traffic, and transactions became concentrated on major platforms, many people began to notice something: **You made the work, but whether you could keep doing it after leaving the platform wasn’t entirely up to you.**
 
-### 03 / Web 3.0：我们能不能不必每次从零开始？
+### 03 / Web 3.0: Can we stop having to start from scratch?
 
-我说的 Web 3.0，不只是一套关于区块链、钱包和数字资产的技术概念。对我来说，普通人真正能得到的，是实实在在的三件事：
+When I talk about Web 3.0, I mean more than blockchains, wallets, or digital assets. To me, there are three practical things ordinary people stand to gain:
 
-- **东西带得走：** 想换平台时，能带走自己的作品和可迁移的记录。愿意继续关注你的人，也有办法重新找到你。
-- **用途说了算：** 别人想用你的作品或形象，可以来谈。但用在哪里、用多久、能不能转授权，必须说清楚。
-- **收益查得到：** 作品用了几次、按什么条件结算、该付的钱有没有付，不必只靠某一家平台的后台说了算。
+- **You can take your work with you.** If you switch platforms, you can bring your work and the records that can be transferred. People who want to keep following you have a way to find you again.
+- **You decide how your work is used.** If someone wants to use your work or likeness, they can ask. Where they can use it, for how long, and whether they can sublicense it should all be clear.
+- **You can verify what you’re owed.** You shouldn’t have to rely on one platform’s records alone to find out how many times your work was used, how payment was calculated, or whether you’ve been paid.
 
-举个例子：我同意让一部纪录片用我的歌，不等于我也同意拿它去做广告。这个道理并不新，而下一代互联网真正该做好的，是让这种区别在不同平台上依然讲得清、查得到。
+For example, if I agree to let a documentary use one of my songs, that doesn’t mean I’ve also agreed to let it be used in an advert. There’s nothing new about that distinction. What the next internet should do better is make those permissions clear and verifiable across platforms.
 
-### 04 / 历史不是倒退，而是螺旋上升
+### 04 / Progress isn’t a step backwards: it moves in a spiral
 
-Web 3.0 不是让大家退回各自建站、彼此难以找到的年代。我们完全可以保留 Web 2.0 的传播和协作能力，同时找回 Web 1.0 那种独立性。只是这一次，独立的不只是网站，还有人。
+Web 3.0 isn’t about going back to a time when we all had separate sites and struggled to find one another. We can keep the reach and ease of collaboration that Web 2.0 gave us while bringing back some of the independence of Web 1.0. This time, it’s not just websites that can be independent. It’s people, too.
 
-这也可能改变价值在个人和平台之间的分配。大公司不会因为一个新名词就消失，好的平台依然可以靠制作、发行、撮合和交易服务赚钱。只是以后，**人们留在某个平台，应该是因为这里做得好，而不是因为离开就得从头来。**
+That could also change how value is shared between individuals and platforms. Large companies won’t disappear because of a new label. Good platforms can still earn money by helping people produce and distribute work, find the right partners, and make transactions. But **people should stay because a platform serves them well, not because leaving means starting over.**
 
-如果 Web 3.0 真能给普通人带来什么改变，我希望是这样的：你能带走自己的作品，决定别人怎么用你的形象，也能看清每一笔收入是怎么来的。即使有一天你不在了，只要作品还在被使用，收益也可以按你生前的安排，继续给你指定的人或机构。AI 可以协助记录、核对和执行这些安排，但决定权来自你，不来自 AI，也不来自平台。
+If Web 3.0 can make a real difference to ordinary people, here’s what I hope it looks like: you can take your work with you, decide how others use your likeness, and see where each payment comes from. Even after you’re gone, if your work is still being used, the income it earns can continue to go to the people or organisations you named in the arrangements you made while you were alive. AI can help record, verify, and carry out those arrangements, but the decisions are yours, not AI’s and not the platform’s.
 
-> **你有离开平台的自由，也有离开之后继续创作、授权和获得收入的能力。离开平台，不意味着失去对作品的控制；离开这个世界，也不意味着你留下的作品和权益不能按你的意愿传承。**
+> **You have the freedom to leave a platform and the ability to keep creating, licensing your work, and earning after you leave. Leaving a platform needn’t mean losing control of your work. And leaving this world needn’t mean the work and rights you leave behind can’t be passed on according to your wishes.**

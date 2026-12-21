@@ -1,4 +1,4 @@
-[中文](README.md)
+[简体中文](README.zh.md) · English
 
 ![What Could Web 3.0 Look Like, and What Could It Really Give Us?](web3-0-bilingual-tech.png)
 
